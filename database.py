@@ -67,7 +67,7 @@ class DealershipDB(object):
 
     def add_car(self, car:Car):
         if not isinstance(car, Car):
-            raise ValueError
+            raise ValueError('Car arg should be an instance of Car model')
 
         conn = self._get_connection()
         cursor = conn.cursor()

@@ -1,6 +1,5 @@
 class Car:
     def __init__(self, make, model, year, price, mileage, id=None):
-        # Optional validation
         if year < 0:
             raise ValueError("Year cannot be negative")
         if price < 0:
