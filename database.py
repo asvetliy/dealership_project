@@ -2,7 +2,7 @@ import sqlite3
 from models import Car
 
 
-class DealershipDB(object):
+class DealershipDB:
     DB_FILENAME = 'dealership.db'
     SAMPLE_CARS = [
         ("Toyota", "Camry", 2021, 24999.99, 15000),

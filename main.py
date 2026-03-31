@@ -19,11 +19,11 @@ def show_menu():
 # Add
 def add_car_flow():
     try:
-        make = input("Enter make: ")
-        model = input("Enter model: ")
-        year = int(input("Enter year: "))
-        price = float(input("Enter price: "))
-        mileage = int(input("Enter mileage: "))
+        make = input("Enter make [String]: ")
+        model = input("Enter model [String]: ")
+        year = int(input("Enter year [Integer]: "))
+        price = float(input("Enter price [Float]: "))
+        mileage = int(input("Enter mileage [Integer]: "))
 
         car = Car(make, model, year, price, mileage)
         db.add_car(car)
@@ -137,7 +137,7 @@ def main():
             print("Goodbye! 👋")
             break
         else:
-            print("Invalid choice. Please enter 1–6.")
+            print("❌Invalid choice. Please enter 1–6.")
 
 
 if __name__ == "__main__":
